@@ -1,0 +1,11 @@
+// Must work, A is consider a superclass of D
+import A;
+import B;
+import D;
+class C extends D{
+    A a;
+    public int nothing(){
+        a = new D();
+        return 1;
+    }
+}

@@ -1,0 +1,10 @@
+import B;
+import C;
+
+class A{
+    B b;
+    public C foo(){
+        return b;
+    }
+
+}

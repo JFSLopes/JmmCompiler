@@ -1,0 +1,14 @@
+import B;
+
+class A{
+    public int foo(){
+        A a;
+        this.bar(a);
+        return 0;
+    }
+
+    public int bar(A param){
+        return 0;
+    }
+
+}

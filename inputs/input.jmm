@@ -1,0 +1,56 @@
+/*import arroz.A;
+class HelloWorld {
+    int i;
+    public int master(int b, int c){
+        int e;
+        int [] h;
+        HelloWorld a;
+        A z;
+        e = z.foo(5,6);
+        e = this.master(1,2);
+        a.master(3,4);
+        A.foo(5,6);
+        a = new HelloWorld();
+        z = new A();
+        h = new int[4];
+        e = h.length;
+        e = i;
+        e = e + 1;
+        i = 7;
+        return 1;
+    }
+
+    public static void main(String[] a){
+
+    }
+}*/
+/*
+import ioPlus;
+class ArrayAccess {
+
+	public static void main(String[] args) {
+	    int[] a;
+        a = new int[5];
+        a[0] = 1;
+		a[1] = 2;
+		a[2] = 3;
+		a[3] = 4;
+		a[4] = 5;
+
+        ioPlus.printResult(a[0]);
+        ioPlus.printResult(a[1]);
+        ioPlus.printResult(a[2]);
+        ioPlus.printResult(a[3]);
+        ioPlus.printResult(a[4]);
+
+	}
+}
+*/
+class HelloWorld {
+
+    public static void main(String[] args){
+        HelloWorld a;
+        HelloWorld.main(args);
+        a.main(args);
+    }
+}

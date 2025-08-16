@@ -1,0 +1,10 @@
+// Must work, Child class being stored in the Superclass
+import A;
+import B;
+class C extends B{
+    B b;
+    public int nothing(){
+        b = new C();
+        return 1;
+    }
+}

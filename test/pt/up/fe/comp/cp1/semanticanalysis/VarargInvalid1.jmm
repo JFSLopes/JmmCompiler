@@ -1,0 +1,11 @@
+class HelloWorld{
+
+    int[] foo(int[] a, boolean b, String[] c, int... d){
+        return [];
+    }
+
+    static void main(String[] args){
+        HelloWorld b;
+        b.foo([1], false, args, 1, 2, [1,2]);
+    }
+}

@@ -1,0 +1,10 @@
+// Must fail, C cannot consider a superclass of A
+import A;
+import B;
+class C extends D{
+    C c;
+    public int nothing(){
+        c = new A();
+        return 1;
+    }
+}
